@@ -1,0 +1,9 @@
+.android-sdk/
+.gradle/
+.gradle-dist/
+.jdk/
+app/build/
+build/
+local.properties
+.idea/
+*.iml
